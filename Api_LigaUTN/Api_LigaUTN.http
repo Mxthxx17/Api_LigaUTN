@@ -1,0 +1,6 @@
+@Api_LigaUTN_HostAddress = http://localhost:5226
+
+GET {{Api_LigaUTN_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
